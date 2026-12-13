@@ -15,12 +15,11 @@
 ### 👨‍🎓 About Me
 
 - 🧑 Born in **2005** in Dong Thap, currently based in **Ho Chi Minh City, Vietnam**.
-- 🎓 Pursuing a Bachelor of Engineering in **Computer Science (Minor in Applied AI)** at **HCMUT** (CPA: **3.71/4.00**).
+- 🎓 Pursuing a Bachelor of Engineering in **Computer Science (Specializing in AI)** at **HCMUT** (CPA: **3.71/4.00**).
 - 🤖 **Core Focus:** Machine Learning, Deep Learning, Computer Vision, NLP, and Reinforcement Learning.
-- 🔬 **Research:** Optimization of Continual Learning Strategies (Nested Learning & Continuum Memory Systems).
-- 🎯 **Goals:** Seeking an AI Engineer Internship (Short-term) to build scalable systems, with the ultimate aim of becoming a core AI Engineer and pursuing advanced international education (Long-term).
-- 🌐 **Language:** English (TOEIC 855)
-- 📫 **Reach me at:** buitranduykhang2005@gmail.com or khang.buitranduycse@hcmut.edu.vn
+- 🔬 **Research:** Optimization of Continual Learning Strategies.
+- 🎯 **Goals:** Becoming a core AI Engineer and pursuing advanced international education.
+- 📫 **Reach me at:** kelvin.duykhang.dev@gmail.com or khang.buitranduycse@hcmut.edu.vn
 
 ---
 
@@ -47,22 +46,6 @@
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
-
----
-
-### 🚀 Featured Research & Projects
-
-#### 1. Optimization of Continual Learning Strategy (ViT-CMS)
-> Architected a novel Replay-Free Nested Learning system using a ViT-Base backbone. Integrated Continuum Memory Systems to mitigate catastrophic forgetting without storing raw data, achieving **73.1% F1-score** and **75.0% Stability** on CIFAR-10.
-
-#### 2. Agentic RAG Framework for Legal Document Retrieval
-> Developed a scalable QA system using **LangGraph, FAISS, and Llama-3.1** to autonomously extract facts from 20,000+ unstructured OCR-degraded documents. Deployed via a JWT-secured **Django REST API** on Hugging Face Spaces.
-
-#### 3. Autonomous Driving System (RL & Vision Integration)
-> Engineered a navigation system integrating **Deep Deterministic Policy Gradient (DDPG)** for continuous vehicle control with **YOLOv11** for real-time perception. Implemented robust PyTorch training pipelines with advanced augmentation.
-
-#### 4. Vietnam AQI Forecasting System
-> Architected a **Dual Embedding BiLSTM with Attention** to model complex spatio-temporal dependencies. Achieved **RMSE ~0.43** for a 7-day recursive forecast using a custom Weighted MSE/Huber Loss to handle outliers.
 
 ---
 
